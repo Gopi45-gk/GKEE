@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GKEE Home Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#b89fff",
+                        "on-background": "#dee5ff",
+                        "outline-variant": "#40485d",
+                        "on-tertiary-container": "#100003",
+                        "surface-dim": "#060e20",
+                        "on-primary": "#37008e",
+                        "on-tertiary": "#48001c",
+                        "on-surface": "#dee5ff",
+                        "inverse-surface": "#faf8ff",
+                        "primary-fixed-dim": "#a07dff",
+                        "primary": "#b89fff",
+                        "on-secondary-fixed": "#003a42",
+                        "surface-bright": "#1f2b49",
+                        "on-primary-container": "#2a0070",
+                        "inverse-on-surface": "#4d556b",
+                        "tertiary-fixed-dim": "#ff769b",
+                        "secondary-container": "#006875",
+                        "on-tertiary-fixed": "#380014",
+                        "secondary": "#00e3fd",
+                        "background": "#060e20",
+                        "primary-container": "#ac8eff",
+                        "on-primary-fixed-variant": "#350088",
+                        "on-secondary-container": "#e8fbff",
+                        "surface-container-highest": "#192540",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "on-error": "#490013",
+                        "surface-container": "#0f1930",
+                        "on-surface-variant": "#a3aac4",
+                        "error": "#ff6e84",
+                        "surface-container-high": "#141f38",
+                        "error-dim": "#d73357",
+                        "tertiary-fixed": "#ff8fa9",
+                        "surface-container-lowest": "#000000",
+                        "secondary-dim": "#00d4ec",
+                        "tertiary-dim": "#ff6c95",
+                        "on-primary-fixed": "#000000",
+                        "inverse-primary": "#6d23f9",
+                        "outline": "#6d758c",
+                        "primary-fixed": "#ac8eff",
+                        "surface": "#060e20",
+                        "surface-variant": "#192540",
+                        "secondary-fixed": "#26e6ff",
+                        "primary-dim": "#834fff",
+                        "on-secondary-fixed-variant": "#005964",
+                        "on-tertiary-fixed-variant": "#770033",
+                        "on-secondary": "#004d57",
+                        "tertiary": "#ff6c95",
+                        "error-container": "#a70138",
+                        "tertiary-container": "#fd3e80",
+                        "surface-container-low": "#091328"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-panel {
+            background-color: rgba(25, 37, 64, 0.4); /* surface-variant at 40% */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        /* Hide scrollbar for trending section */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24 md:pb-0 relative overflow-x-hidden">
+<!-- TopNavBar (Web) -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] border-b-0 hidden md:block">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-7xl mx-auto">
+<!-- Brand -->
+<a class="text-2xl font-black tracking-tighter bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent" href="#">
+                GKEE
+            </a>
+<!-- Search (Right aligned as per JSON) -->
+<div class="flex-1 flex justify-end items-center space-x-8 pr-8">
+<div class="relative w-64 group">
+<input class="w-full bg-surface-container-highest border-0 rounded-full py-2 pl-4 pr-10 text-on-surface placeholder-on-surface-variant focus:ring-0 focus:outline-none focus:bg-surface-bright transition-all group-hover:bg-surface-bright text-sm" placeholder="Search..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant group-hover:text-secondary pointer-events-none text-xl">search</span>
+</div>
+</div>
+<!-- Links & Actions -->
+<div class="flex items-center space-x-6">
+<!-- Navigation Links -->
+<a class="text-cyan-400 font-bold border-b-2 border-cyan-400 pb-1 font-['Inter'] tracking-tight" href="#">Shop</a>
+<a class="text-slate-300 hover:text-white transition-colors font-['Inter'] tracking-tight hover:bg-white/5 transition-all duration-300 px-2 rounded-md" href="#">Categories</a>
+<a class="text-slate-300 hover:text-white transition-colors font-['Inter'] tracking-tight hover:bg-white/5 transition-all duration-300 px-2 rounded-md" href="#">Featured</a>
+<!-- Trailing Icon Actions -->
+<div class="flex space-x-2 pl-4 border-l border-outline-variant/20">
+<button class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">language</span>
+</button>
+<button class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">dark_mode</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-0 md:pt-20">
+<!-- Hero Section: "The Ethereal Curator" -->
+<section class="relative w-full h-[870px] min-h-[600px] flex items-center justify-start overflow-hidden bg-surface-container-lowest">
+<!-- Hero Background Image (Simulated Slider Active Slide) -->
+<div class="absolute inset-0 z-0">
+<img alt="High-end lifestyle fashion" class="w-full h-full object-cover opacity-60" data-alt="high-end minimalist fashion model standing in a softly lit brutalist concrete studio wearing flowing silk garments, ethereal mood, dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOOwRwTfAdqOZ2C1DgE_aAB0hGKGYMkujH3AD7IoVPheBiYP0DLiUWV-nL24ys-yfjFSFZn5YXR-DeUwGTdF2a50AhJx5De452X_2C7gsrzRuqKfhn_qpxe4fRz7YOj0wXeZSbk9YBaTuV2FmtW644_Fn09NhmR4ene6aKciOXNmJ-496fm03OZA0NDfM-oZYrqjq6-ceouhcz8-oTWyeL4H-DyWMTBn-ApeXkuv3hBXtpWoZ9uhZwtDEqFoOcA1tPJ4hBmblFqjnZ"/>
+<!-- Ethereal Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<!-- Hero Content (Asymmetrical, high contrast typography) -->
+<div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-start pt-20">
+<span class="text-secondary tracking-[0.2em] text-xs font-bold uppercase mb-4 opacity-80">Curated Excellence</span>
+<h1 class="text-5xl md:text-7xl font-black text-on-surface leading-[1.1] tracking-[-0.03em] max-w-2xl mb-6 font-headline drop-shadow-2xl">
+                    Discover The<br/>Art Of Living
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-xl mb-10 font-body font-light leading-relaxed">
+                    Explore a handpicked selection of premium goods. From artisanal home decor to cutting-edge technology, curated for the modern connoisseur.
+                </p>
+<div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+<!-- Primary Button (Gradient, Full Radius) -->
+<button class="bg-gradient-to-r from-primary to-secondary hover:from-primary-dim hover:to-secondary-dim text-surface-container-lowest font-bold py-4 px-10 rounded-full transition-all shadow-[0_0_20px_rgba(0,227,253,0.3)] hover:shadow-[0_0_30px_rgba(0,227,253,0.5)] flex items-center justify-center space-x-2 group">
+<span>Shop Now</span>
+<span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<!-- Secondary Button (Glassmorphic) -->
+<button class="glass-panel text-on-surface font-medium py-4 px-10 rounded-full hover:bg-surface-variant/60 transition-all border border-outline-variant/20">
+                        View Lookbook
+                    </button>
+</div>
+</div>
+<!-- Slider Indicators (Abstract) -->
+<div class="absolute bottom-10 left-12 md:left-24 z-10 flex space-x-3">
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+<div class="w-4 h-1 bg-on-surface-variant/30 rounded-full cursor-pointer hover:bg-on-surface-variant/50 transition-colors"></div>
+<div class="w-4 h-1 bg-on-surface-variant/30 rounded-full cursor-pointer hover:bg-on-surface-variant/50 transition-colors"></div>
+</div>
+</section>
+<!-- Categories: Animated Gradient Cards -->
+<section class="py-24 bg-surface-container-low px-6 md:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl md:text-5xl font-black font-headline tracking-tight text-on-surface mb-2">Categories</h2>
+<p class="text-on-surface-variant font-body">Explore our curated collections</p>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-10">
+<!-- Category Card 1: Groceries -->
+<a class="group relative rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-surface-container-highest aspect-square flex flex-col justify-end p-8 border border-outline-variant/10 hover:border-secondary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,227,253,0.15)]" href="#">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-highest to-surface-dim z-0"></div>
+<!-- Hover Glow -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary-dim/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+<div class="relative z-10 flex flex-col items-start h-full justify-between">
+<div class="w-16 h-16 rounded-full glass-panel flex items-center justify-center border border-white/5 group-hover:scale-110 group-hover:text-secondary transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">local_mall</span>
+</div>
+<div>
+<h3 class="text-xl md:text-2xl font-bold text-on-surface group-hover:text-secondary transition-colors">Groceries</h3>
+<p class="text-sm text-on-surface-variant mt-1 opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">Premium Pantry</p>
+</div>
+</div>
+</a>
+<!-- Category Card 2: Farmers -->
+<a class="group relative rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-surface-container-highest aspect-square flex flex-col justify-end p-8 border border-outline-variant/10 hover:border-secondary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,227,253,0.15)]" href="#">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-highest to-surface-dim z-0"></div>
+<div class="absolute inset-0 bg-gradient-to-br from-primary-dim/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+<div class="relative z-10 flex flex-col items-start h-full justify-between">
+<div class="w-16 h-16 rounded-full glass-panel flex items-center justify-center border border-white/5 group-hover:scale-110 group-hover:text-secondary transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">agriculture</span>
+</div>
+<div>
+<h3 class="text-xl md:text-2xl font-bold text-on-surface group-hover:text-secondary transition-colors">Farmers</h3>
+<p class="text-sm text-on-surface-variant mt-1 opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">Fresh Produce</p>
+</div>
+</div>
+</a>
+<!-- Category Card 3: Home Makers -->
+<a class="group relative rounded-[2rem] md:rounded-[3rem] overflow-hidden bg-surface-container-highest aspect-square flex flex-col justify-end p-8 border border-outline-variant/10 hover:border-secondary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,227,253,0.15)]" href="#">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-highest to-surface-dim z-0"></div>
+<div class="absolute inset-0 bg-gradient-to-br from-primary-dim/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
+<div class="relative z-10 flex flex-col items-start h-full justify-between">
+<div class="w-16 h-16 rounded-full glass-panel flex items-center justify-center border border-white/5 group-hover:scale-110 group-hover:text-secondary transition-all duration-500">
+<span class="material-symbols-outlined text-3xl text-primary" data-weight="fill">chair</span>
+</div>
+<div>
+<h3 class="text-xl md:text-2xl font-bold text-on-surface group-hover:text-secondary transition-colors">Home Makers</h3>
+<p class="text-sm text-on-surface-variant mt-1 opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">Artisan Decor</p>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- Trending Now: Horizontal Scroll ("The Glass Curator") -->
+<section class="py-24 bg-surface px-6 md:px-0">
+<div class="max-w-7xl mx-auto md:px-12 mb-12">
+<h2 class="text-4xl md:text-5xl font-black font-headline tracking-tight text-on-surface mb-2">Trending Now</h2>
+<div class="flex justify-between items-center">
+<p class="text-on-surface-variant font-body">Most desired pieces this week</p>
+<a class="text-primary hover:text-secondary text-sm font-bold flex items-center space-x-1 transition-colors" href="#">
+<span>View All</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Horizontal Scroll Container -->
+<div class="flex overflow-x-auto gap-8 pb-12 pt-4 px-6 md:px-12 no-scrollbar snap-x snap-mandatory">
+<!-- Trending Item 1 (Active/Larger) -->
+<div class="snap-center shrink-0 w-[80vw] md:w-[400px] flex flex-col group relative">
+<div class="rounded-[2rem] overflow-hidden bg-surface-container-highest aspect-[3/4] relative mb-6">
+<img alt="Premium Smart Watch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="minimalist white smart watch hovering over dark reflective surface with moody dramatic lighting, high end product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpck4JzqEFVxHJ-96oUgCDYSyfVTL6OC71TTMf_o3yO3_DIzoJayQ3_fWxjy1V9thOScAArIjKjFpTa7FulHkwC0qJwdfi6HiM_Jf57unTaUVo2f8ijZXyXiewntSBtE-fQvzzQh4Wkdi_VGJ9C4fbCXUfzHCQw4rBYjDbngOqVt7y0RerY-usu6enmdhNtuZuoeTir4qQdVaQk2nk7ZleATDBevxCudTLcaRZrkEs04miJAE-tjvyLat5ecDpcuNRV2QtKLf5_9Qi"/>
+<!-- Glass Overlay on Image -->
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-surface-dim/90 to-transparent">
+<span class="bg-surface-bright/80 backdrop-blur-md text-on-surface text-[10px] uppercase tracking-widest font-bold py-1 px-3 rounded-full border border-white/10">In Stock</span>
+</div>
+</div>
+<div>
+<h4 class="text-xl font-bold text-on-surface mb-1">Obsidian Chronograph</h4>
+<p class="text-on-surface-variant text-sm mb-3">Gadgets</p>
+<div class="flex justify-between items-center">
+<span class="text-secondary font-bold text-lg">$450.00</span>
+<button class="w-10 h-10 rounded-full glass-panel flex items-center justify-center hover:bg-primary transition-colors hover:text-surface-container-lowest">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Trending Item 2 -->
+<div class="snap-center shrink-0 w-[70vw] md:w-[350px] flex flex-col group relative mt-8 opacity-80 hover:opacity-100 transition-opacity">
+<div class="rounded-[2rem] overflow-hidden bg-surface-container-highest aspect-[3/4] relative mb-6">
+<img alt="Luxury Handbag" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale-[20%] group-hover:grayscale-0" data-alt="luxury leather handbag placed elegantly on a modernist concrete pedestal with soft natural light streaming in, neutral aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUs25WQ7AkHnkUNjsrU5TSolM4tEbwPSOJZzsnIXi1-FON5o0xMbyimJgfjnAac8_f3vlppzkGPsszwn9ybza1BuFTit87FSguyzD2PVcvVTRS19r_gPG1CKMa2KpBaa2l0y38Zf2J9gppDdZTRMtvjC5kwMJZyIxhVV2eGPTXArbQG1Xf6GZRjMgY7XVuXjAzDpls31rzZDNYXnr6kK5TAgGwgwv-4enJ4Xj2IrI7JbziUmUx3IOJNvw0vrCEJCwPXzI3J0FvYyyR"/>
+</div>
+<div>
+<h4 class="text-xl font-bold text-on-surface mb-1">Aura Tote Bag</h4>
+<p class="text-on-surface-variant text-sm mb-3">Fashion</p>
+<div class="flex justify-between items-center">
+<span class="text-on-surface font-medium text-lg">$890.00</span>
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-bright transition-colors text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button (Chatbot - Matches Intent of seeking help/interaction on home) -->
+<button class="fixed bottom-24 md:bottom-10 right-6 md:right-10 w-14 h-14 bg-surface-bright rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.5)] border border-outline-variant/30 flex items-center justify-center text-secondary hover:bg-secondary hover:text-surface-container-lowest transition-all duration-300 z-[60] group">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">smart_toy</span>
+</button>
+<!-- Footer -->
+<footer class="w-full border-t border-white/5 pt-12 pb-8 bg-slate-950 pb-32 md:pb-8">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<!-- Brand Column -->
+<div class="flex flex-col space-y-4">
+<span class="text-lg font-bold text-white">GKEE</span>
+<p class="text-sm leading-relaxed text-slate-400">
+                    Curating excellence for the modern lifestyle.
+                </p>
+<!-- Trust Badges (Abstracted) -->
+<div class="flex space-x-3 pt-4">
+<span class="material-symbols-outlined text-slate-500" data-weight="fill">verified</span>
+<span class="material-symbols-outlined text-slate-500" data-weight="fill">lock</span>
+<span class="material-symbols-outlined text-slate-500" data-weight="fill">local_shipping</span>
+</div>
+</div>
+<!-- Links Column 1 -->
+<div class="flex flex-col space-y-3">
+<h5 class="text-on-surface font-bold mb-2">Legal</h5>
+<a class="text-slate-500 hover:text-white transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-white transition-colors text-sm" href="#">Terms of Service</a>
+</div>
+<!-- Links Column 2 -->
+<div class="flex flex-col space-y-3">
+<h5 class="text-on-surface font-bold mb-2">Support</h5>
+<a class="text-slate-500 hover:text-white transition-colors text-sm" href="#">Shipping Info</a>
+<a class="text-slate-500 hover:text-white transition-colors text-sm" href="#">Contact Support</a>
+</div>
+<!-- Newsletter / Closing -->
+<div class="flex flex-col space-y-4 justify-end">
+<p class="text-xs text-slate-500 mt-auto">© 2024 GKEE – Trusted Shopping Experience</p>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[3rem] bg-slate-950/80 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(0,0,0,0.3)] md:hidden">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-6 pt-2">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-600 to-cyan-500 text-white rounded-full p-3 shadow-[0_0_20px_rgba(0,227,253,0.3)] scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Home</span>
+</a>
+<!-- Search -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Search</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">shopping_cart</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GKEE - Category Listing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#b89fff",
+                        "on-background": "#dee5ff",
+                        "outline-variant": "#40485d",
+                        "on-tertiary-container": "#100003",
+                        "surface-dim": "#060e20",
+                        "on-primary": "#37008e",
+                        "on-tertiary": "#48001c",
+                        "on-surface": "#dee5ff",
+                        "inverse-surface": "#faf8ff",
+                        "primary-fixed-dim": "#a07dff",
+                        "primary": "#b89fff",
+                        "on-secondary-fixed": "#003a42",
+                        "surface-bright": "#1f2b49",
+                        "on-primary-container": "#2a0070",
+                        "inverse-on-surface": "#4d556b",
+                        "tertiary-fixed-dim": "#ff769b",
+                        "secondary-container": "#006875",
+                        "on-tertiary-fixed": "#380014",
+                        "secondary": "#00e3fd",
+                        "background": "#060e20",
+                        "primary-container": "#ac8eff",
+                        "on-primary-fixed-variant": "#350088",
+                        "on-secondary-container": "#e8fbff",
+                        "surface-container-highest": "#192540",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "on-error": "#490013",
+                        "surface-container": "#0f1930",
+                        "on-surface-variant": "#a3aac4",
+                        "error": "#ff6e84",
+                        "surface-container-high": "#141f38",
+                        "error-dim": "#d73357",
+                        "tertiary-fixed": "#ff8fa9",
+                        "surface-container-lowest": "#000000",
+                        "secondary-dim": "#00d4ec",
+                        "tertiary-dim": "#ff6c95",
+                        "on-primary-fixed": "#000000",
+                        "inverse-primary": "#6d23f9",
+                        "outline": "#6d758c",
+                        "primary-fixed": "#ac8eff",
+                        "surface": "#060e20",
+                        "surface-variant": "#192540",
+                        "secondary-fixed": "#26e6ff",
+                        "primary-dim": "#834fff",
+                        "on-secondary-fixed-variant": "#005964",
+                        "on-tertiary-fixed-variant": "#770033",
+                        "on-secondary": "#004d57",
+                        "tertiary": "#ff6c95",
+                        "error-container": "#a70138",
+                        "tertiary-container": "#fd3e80",
+                        "surface-container-low": "#091328"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-secondary/30 selection:text-secondary">
+<!-- TopNavBar -->
+<nav class="hidden md:flex justify-between items-center px-8 h-20 w-full fixed top-0 z-50 bg-slate-950/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.12)]">
+<div class="text-2xl font-black tracking-tighter bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent">GKEE</div>
+<div class="flex gap-8 font-['Inter'] tracking-tight">
+<a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 duration-300 px-3 py-2 rounded-lg" href="#">Shop</a>
+<a class="text-cyan-400 font-bold border-b-2 border-cyan-400 pb-1 px-3 py-2" href="#">Categories</a>
+<a class="text-slate-300 hover:text-white transition-colors hover:bg-white/5 duration-300 px-3 py-2 rounded-lg" href="#">Featured</a>
+</div>
+<div class="flex items-center gap-4 text-violet-500 dark:text-violet-400">
+<button class="hover:bg-white/5 transition-all duration-300 p-2 rounded-full"><span class="material-symbols-outlined">language</span></button>
+<button class="hover:bg-white/5 transition-all duration-300 p-2 rounded-full"><span class="material-symbols-outlined">dark_mode</span></button>
+</div>
+</nav>
+<main class="flex-grow pt-24 pb-32 md:pb-12 max-w-[1600px] mx-auto w-full px-6 flex flex-col gap-12">
+<!-- Breadcrumbs -->
+<div class="text-sm font-medium text-on-surface-variant flex items-center gap-2">
+<a class="hover:text-secondary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="hover:text-secondary transition-colors" href="#">Electronics</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-on-surface">Audio &amp; Headphones</span>
+</div>
+<div class="flex flex-col lg:flex-row gap-12 items-start">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-72 flex-shrink-0 flex flex-col gap-8 sticky top-28 bg-surface-container-low p-6 rounded-2xl border border-outline-variant/20">
+<div>
+<h3 class="text-lg font-bold text-on-surface mb-4">Filters</h3>
+<div class="mb-6">
+<h4 class="text-sm font-semibold text-on-surface-variant uppercase tracking-widest mb-3">Price Range</h4>
+<div class="flex items-center gap-2">
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-2 text-sm text-on-surface focus:ring-1 focus:ring-primary/20" placeholder="Min" type="text"/>
+<span class="text-on-surface-variant">-</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-2 text-sm text-on-surface focus:ring-1 focus:ring-primary/20" placeholder="Max" type="text"/>
+</div>
+</div>
+<div class="mb-6">
+<h4 class="text-sm font-semibold text-on-surface-variant uppercase tracking-widest mb-3">Category</h4>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded bg-surface-container-highest border border-outline-variant/30 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[14px] text-transparent group-hover:text-primary transition-colors">check</span>
+</div>
+<span class="text-on-surface group-hover:text-secondary transition-colors">Headphones</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded bg-primary border-none flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-surface">check</span>
+</div>
+<span class="text-secondary font-medium">Earbuds</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded bg-surface-container-highest border border-outline-variant/30 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-[14px] text-transparent group-hover:text-primary transition-colors">check</span>
+</div>
+<span class="text-on-surface group-hover:text-secondary transition-colors">Speakers</span>
+</label>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid Area -->
+<div class="flex-grow flex flex-col gap-8">
+<header class="flex justify-between items-end">
+<div>
+<h1 class="text-4xl lg:text-5xl font-extrabold tracking-tight mb-2">Audio &amp; Headphones</h1>
+<p class="text-on-surface-variant">Showing 124 premium items</p>
+</div>
+<div class="hidden sm:flex items-center gap-4 bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/20">
+<span class="text-sm text-on-surface-variant">Sort by:</span>
+<select class="bg-transparent border-none text-on-surface text-sm focus:ring-0 cursor-pointer outline-none">
+<option>Recommended</option>
+<option>Newest</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+</select>
+</div>
+</header>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Product Card 1 -->
+<article class="bg-surface-container-low rounded-xl overflow-hidden group relative hover:shadow-[0_0_20px_rgba(0,227,253,0.15)] transition-shadow duration-300 flex flex-col">
+<div class="absolute top-4 right-4 z-10 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-tertiary transition-colors border border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="aspect-[4/5] bg-surface-container-highest relative overflow-hidden flex-shrink-0">
+<img alt="Product Image" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="high-end over-ear headphones in matte black, resting on a dark reflective surface with moody dramatic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB152ElFO1TDmRDZ_XCen6f4jWs3hIq90MzFDj-m853_V4MR3KU5qVw9LF5q3KZYW4DyDaGZSG3nGc6yfcGOT3V_6xX-ZMxE8FRUykeLFR2KQJE9v9aJiIGjVecwd_mRZzKyLc67TJwUP11RHKdkRUO_uqcwPYLkheRFjxyzc6G26ZZKj5TPmMWbWgGHpbf4QEWETcLBUZB7-TJhxtOQzYC456OTpp2-DslUq7Xv8goPWGMqmZGInMji7ypiDcuDNTUSiNCEwNjPpkk"/>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between gap-4">
+<div>
+<h3 class="text-lg font-bold text-on-surface mb-1 group-hover:text-secondary transition-colors">Sonic Pro Over-Ear</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Active noise cancellation with 40-hour battery life and premium memory foam cups.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xl font-black bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">$299.00</span>
+<button class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="bg-surface-container-low rounded-xl overflow-hidden group relative hover:shadow-[0_0_20px_rgba(0,227,253,0.15)] transition-shadow duration-300 flex flex-col">
+<div class="absolute top-4 right-4 z-10 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-tertiary transition-colors border border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="aspect-[4/5] bg-surface-container-highest relative overflow-hidden flex-shrink-0">
+<img alt="Product Image" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="sleek true wireless earbuds and charging case in soft white, macro shot on subtle gray background with soft diffused lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD--R0mGShgxCwf1qqlzHl_p0RPRU3LcYY9riOIoA-dHkro4_c7UgnIIDLrxoaGZXGR7w3KabwQy3eRHtBWmrD9FOuNznodXrax3SdxrdehDF5C7JUk9QyZkiktBINomMDCXySzFrtQLK2X2ylktZVtWviIOb6shrem2CYZhiLjOj86mT5nIlRLuGmic32BF4yffKbBT5XJGxhs3FxH1FKbH1BiJVkErIBveWnThf97AVxLIniIwJkIOJ_d5vW8-E9ibYxKLlNBxbpM"/>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between gap-4">
+<div>
+<h3 class="text-lg font-bold text-on-surface mb-1 group-hover:text-secondary transition-colors">Aura True Wireless</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Crystal clear audio in an ultra-compact design. IPX4 water resistant.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xl font-black bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">$149.00</span>
+<button class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="bg-surface-container-low rounded-xl overflow-hidden group relative hover:shadow-[0_0_20px_rgba(0,227,253,0.15)] transition-shadow duration-300 flex flex-col">
+<div class="absolute top-4 right-4 z-10 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-tertiary transition-colors border border-outline-variant/20">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="aspect-[4/5] bg-surface-container-highest relative overflow-hidden flex-shrink-0">
+<img alt="Product Image" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="premium minimalist smart speaker in slate grey, sitting on a wooden shelf with warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClNitSmBRaS5i21UH4W59aptwmZdDOwDILx7ZxyzoCFIfno0BgrYVctJdjQWVKQMSYRHjEB-dsF2iVbeWSivv4HX_8u7gkUF6QV3HgQ0mdVE2ZwcmSStJvQh57GTB_mxosqxYN4P60qyBOrf7KWJnJzlB5_P3cobK-wWVdDhsmubYe90Ro1H7d-JRnzhFWoeWbpRpUb_WUZRQB-ORGkfkvnxBuob0sHUp7TFQC28lkLeddgLLfXD35ViPrnZoh7xGOCbFh9XuRyzh3"/>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-between gap-4">
+<div>
+<h3 class="text-lg font-bold text-on-surface mb-1 group-hover:text-secondary transition-colors">Echo Base Station</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Room-filling sound with integrated smart home controls and deep bass.</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xl font-black bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">$199.00</span>
+<button class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination / Load More -->
+<div class="flex justify-center mt-8">
+<button class="px-8 py-3 rounded-full bg-surface-variant/40 backdrop-blur-md text-on-surface font-semibold hover:bg-surface-variant hover:text-secondary transition-all border border-outline-variant/20">
+                        Load More Products
+                    </button>
+</div>
+</div>
+</div>
+<!-- Recommended Section -->
+<section class="mt-16 pt-16 border-t border-outline-variant/20">
+<h2 class="text-2xl font-bold mb-8">Recommended For You</h2>
+<div class="flex gap-6 overflow-x-auto pb-8 snap-x">
+<!-- Mini Card 1 -->
+<div class="w-64 flex-shrink-0 bg-surface-container-low rounded-xl p-4 snap-start border border-outline-variant/10 hover:border-primary/30 transition-colors cursor-pointer group">
+<div class="aspect-square bg-surface-container-highest rounded-lg mb-4 overflow-hidden">
+<img alt="Accessory" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="premium braided audio cable coiled neatly on a dark surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN9aNicxkeQ0bNW6Ro-oxX_egxGgIzB21H_M0vVGUbiFUvCNZmZlsMS1dmg2RRN3ofEsDgXUvBNP_6ydFLg0Bpvh3FkzSrGaZbVYi47yCK04cI9gAkEdqhkqp2yPEUTqKE52g5ETXbla34l16vSbKMKmU8He55hDn41lnsHkifFO2oLV0DhhI-ZvaoiLMBC4rWY1aFNu_aJAKbD6tfUBLXPiXJXDaB_r6K8NcAmjrlB6XBrVV2jX92yzioO-sFkY2SjtLWdvRA93NL"/>
+</div>
+<h4 class="font-semibold text-on-surface mb-1 group-hover:text-secondary transition-colors">Audiophile Cable Pro</h4>
+<p class="text-primary font-bold">$45.00</p>
+</div>
+<!-- Mini Card 2 -->
+<div class="w-64 flex-shrink-0 bg-surface-container-low rounded-xl p-4 snap-start border border-outline-variant/10 hover:border-primary/30 transition-colors cursor-pointer group">
+<div class="aspect-square bg-surface-container-highest rounded-lg mb-4 overflow-hidden">
+<img alt="Accessory" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="sleek modern headphone stand holding over-ear headphones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLDiuKnrjXOyBC07iGskZ5fd111XEdstgWbU6e-8oMHcCBvI7ZLoBEzjjZ-xRAg8BmDrXSoDHrPkKy3FElNOz4LypMu-iFFCggslF2CnSnyjqCyd2r2PQEzfR7stkiqrw4giVmTpBw8Jz4aOrpC6sPBEDqkjT6ECLaarrRST9b4kJ3iEbnUdGHuPav6RFJYTEVvK7KNadWS5DEimpnemsCLBcNB6_WYAmGDopsFYukEM3iRb9LuwCUWA8A5Lgv7ujzBJDQWxWTbgh3"/>
+</div>
+<h4 class="font-semibold text-on-surface mb-1 group-hover:text-secondary transition-colors">Alloy Headphone Stand</h4>
+<p class="text-primary font-bold">$60.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-6 pt-2 bg-slate-950/80 backdrop-blur-2xl rounded-t-[3rem] shadow-[0_-10px_40px_rgba(0,0,0,0.3)] z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">home</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-600 to-cyan-500 text-white rounded-full p-3 shadow-[0_0_20px_rgba(0,227,253,0.3)] scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">search</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">shopping_cart</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 hover:text-cyan-300 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">person</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Profile</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full border-t border-white/5 pt-12 pb-8 bg-slate-950 mt-auto">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12 text-sm leading-relaxed text-slate-400">
+<div>
+<div class="text-lg font-bold text-white mb-4">GKEE</div>
+<p>© 2024 GKEE – Trusted Shopping Experience</p>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Shipping Info</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>

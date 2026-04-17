@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GKEE - Secure Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#b89fff",
+                        "on-background": "#dee5ff",
+                        "outline-variant": "#40485d",
+                        "on-tertiary-container": "#100003",
+                        "surface-dim": "#060e20",
+                        "on-primary": "#37008e",
+                        "on-tertiary": "#48001c",
+                        "on-surface": "#dee5ff",
+                        "inverse-surface": "#faf8ff",
+                        "primary-fixed-dim": "#a07dff",
+                        "primary": "#b89fff",
+                        "on-secondary-fixed": "#003a42",
+                        "surface-bright": "#1f2b49",
+                        "on-primary-container": "#2a0070",
+                        "inverse-on-surface": "#4d556b",
+                        "tertiary-fixed-dim": "#ff769b",
+                        "secondary-container": "#006875",
+                        "on-tertiary-fixed": "#380014",
+                        "secondary": "#00e3fd",
+                        "background": "#060e20",
+                        "primary-container": "#ac8eff",
+                        "on-primary-fixed-variant": "#350088",
+                        "on-secondary-container": "#e8fbff",
+                        "surface-container-highest": "#192540",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#00d7f0",
+                        "on-error": "#490013",
+                        "surface-container": "#0f1930",
+                        "on-surface-variant": "#a3aac4",
+                        "error": "#ff6e84",
+                        "surface-container-high": "#141f38",
+                        "error-dim": "#d73357",
+                        "tertiary-fixed": "#ff8fa9",
+                        "surface-container-lowest": "#000000",
+                        "secondary-dim": "#00d4ec",
+                        "tertiary-dim": "#ff6c95",
+                        "on-primary-fixed": "#000000",
+                        "inverse-primary": "#6d23f9",
+                        "outline": "#6d758c",
+                        "primary-fixed": "#ac8eff",
+                        "surface": "#060e20",
+                        "surface-variant": "#192540",
+                        "secondary-fixed": "#26e6ff",
+                        "primary-dim": "#834fff",
+                        "on-secondary-fixed-variant": "#005964",
+                        "on-tertiary-fixed-variant": "#770033",
+                        "on-secondary": "#004d57",
+                        "tertiary": "#ff6c95",
+                        "error-container": "#a70138",
+                        "tertiary-container": "#fd3e80",
+                        "surface-container-low": "#091328"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Ethereal Glow Utilities */
+        .glass-card {
+            background-color: rgba(25, 37, 64, 0.35); /* surface-variant with opacity */
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(64, 72, 93, 0.2); /* ambient shadow + ghost border */
+        }
+        
+        input[type="text"]:focus, input[type="email"]:focus {
+            box-shadow: none;
+        }
+        
+        /* Hide number input arrows */
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type=number] {
+            -moz-appearance: textfield;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex items-center justify-center relative overflow-hidden antialiased selection:bg-secondary/30 selection:text-secondary">
+<!-- Ambient Background -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-screen" data-alt="blurred view of a high-end fashion boutique interior with soft violet and cyan neon reflections on glass, ethereal mood" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8mXNIe7pw_KkOQIs8prp6S_u62CSn9sv15Urqe_gYB2dF1cfOenpG2LyhN31awXWuunw0YB2HciWUASWl6IX4P3RLYw7UI3zBcoPE8HM5KVo4akyy-kfKwEvO7Y9CWDKJI-gbG51-5VhTf337K8YPhHEWpTzcux8ES5b37gSsYQTqZx6ZV_-UtSkJchPEkVKhCb6IBxOSlpJ8LeK7Jko9UdCvFZvWQ0R6umhRa8DvnhDVrsWs0CMhIxpBhZV1v_2NAFMnKMalV_IN');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-surface/90 to-surface-container-low/60"></div>
+<!-- Subtle Glow Orbs -->
+<div class="absolute top-1/4 left-1/4 w-[40rem] h-[40rem] bg-primary-dim/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+</div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 w-full max-w-[480px] px-6 py-12">
+<!-- Glassmorphic Login Card -->
+<div class="glass-card rounded-xl p-8 sm:p-12 flex flex-col items-center w-full">
+<!-- Brand Anchor -->
+<div class="text-3xl font-black tracking-tighter bg-gradient-to-r from-violet-500 to-cyan-400 bg-clip-text text-transparent mb-8">
+                GKEE
+            </div>
+<!-- Header -->
+<div class="w-full text-center mb-10">
+<h1 class="font-headline text-3xl font-bold tracking-tight text-on-surface mb-3">Secure Login with OTP</h1>
+<p class="text-on-surface-variant text-base">Enter your email to receive a secure code.</p>
+</div>
+<form class="w-full flex flex-col gap-8">
+<!-- Step 1: Email Input (Completed State Representation) -->
+<div class="w-full relative group">
+<div class="absolute inset-0 bg-surface-container-highest rounded-lg opacity-50 pointer-events-none"></div>
+<div class="relative flex items-center justify-between p-4 rounded-lg border border-outline-variant/10">
+<div class="flex flex-col gap-1">
+<span class="font-label text-xs uppercase tracking-[0.1em] text-on-surface-variant font-medium">Email Address</span>
+<span class="text-on-surface font-medium">user@example.com</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-dim shadow-[0_0_15px_rgba(184,159,255,0.1)]">
+<span class="material-symbols-outlined" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Spacer / Divider implicit through gap -->
+<!-- Step 2: OTP Input Area -->
+<div class="w-full flex flex-col gap-6">
+<div class="flex items-center justify-center gap-2 text-secondary bg-secondary/10 py-3 px-4 rounded-lg w-fit mx-auto border border-secondary/20">
+<span class="material-symbols-outlined text-lg" data-icon="mail">mail</span>
+<span class="text-sm font-medium">OTP sent to your email</span>
+</div>
+<div class="flex justify-between gap-2 sm:gap-3 w-full">
+<input autocomplete="off" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none" maxlength="1" type="text" value="8"/>
+<input autocomplete="off" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none" maxlength="1" type="text" value="4"/>
+<input autocomplete="off" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none" maxlength="1" type="text" value="2"/>
+<input autocomplete="off" autofocus="" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none shadow-[0_0_15px_rgba(0,227,253,0.1)]" maxlength="1" type="text"/>
+<input autocomplete="off" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none" maxlength="1" type="text"/>
+<input autocomplete="off" class="w-full h-16 rounded-lg bg-surface-container-highest text-center text-2xl font-bold text-on-surface border border-outline-variant/20 focus:border-secondary focus:ring-1 focus:ring-secondary focus:bg-surface transition-all outline-none" maxlength="1" type="text"/>
+</div>
+<!-- Primary Action -->
+<button class="w-full mt-4 h-14 rounded-full bg-gradient-to-r from-primary-dim to-secondary text-surface-container-lowest font-bold text-lg hover:shadow-[0_0_25px_rgba(0,227,253,0.4)] transition-all duration-300 flex items-center justify-center gap-2 group" type="button">
+                        Verify Code
+                        <span class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<!-- Resend Timer -->
+<div class="text-center mt-2">
+<p class="text-on-surface-variant text-sm flex items-center justify-center gap-2">
+                            Didn't receive the code? 
+                            <button class="text-on-surface font-medium opacity-50 cursor-not-allowed hover:opacity-50 transition-opacity" disabled="" type="button">
+                                Resend in <span class="text-secondary font-mono">00:54</span>
+</button>
+</p>
+</div>
+</div>
+</form>
+</div>
+<!-- Back to safe zone -->
+<div class="mt-8 text-center">
+<a class="inline-flex items-center justify-center gap-2 text-on-surface-variant hover:text-secondary transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+                Return to Shop
+            </a>
+</div>
+</main>
+</body></html>
